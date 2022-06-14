@@ -1,4 +1,4 @@
 ## Topics
-Data Manipulation
-Data Visualization
-Programming
+* Data Manipulation
+* Data Visualization
+* Programming
